@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Harvey Moreno, a professional Frontend Developer specializing in responsive, clean design.">
+    <title>Harvey Moreno | Frontend Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Inter:wght@300;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="digitalFireCanvas"></canvas>
+
+    <header class="navbar" id="navbar">
+        <h2 class="logo">Moreno<span>.</span></h2>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text animate-on-load">
+                <p class="greeting">Hello World, I am</p>
+                <h1>Harvey S. Moreno</h1>
+                <h3 class="typing-container">a <span class="typing-text"></span><span class="cursor">|</span></h3>
+                <p class="desc">
+                    I forge responsive, high-performance web interfaces using modern frontend technologies. Passionate about clean architecture, scalable code, and exceptional UI/UX design.
+                </p>
+                <div class="buttons">
+                    <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                    <a href="#" class="btn btn-secondary">Download CV</a>
+                </div>
+            </div>
+            <div class="hero-img animate-on-load">
+                <img src="image/webphoto-removebg-preview.png" alt="Harvey Moreno - Profile Photo" class="blob-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section reveal">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I am a detail-oriented Bachelor of Science in Information Technology graduate specializing in Web Development. My goal is to build simple, beautiful, and efficient front-end experiences. When I'm not coding, I'm exploring new UI trends or optimizing performance bottlenecks.</p>
+                </div>
+                <div class="about-placeholder">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" 
+     alt="Modern Coding Workspace" 
+     class="blob-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+        <div class="container">
+            <h2>Core Competencies</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <div class="skill-info"><span>HTML5</span><span>95%</span></div>
+                    <div class="skill-bar"><span class="progress" data-width="95%"></span></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <div class="skill-info"><span>CSS3 / Sass</span><span>90%</span></div>
+                    <div class="skill-bar"><span class="progress" data-width="90%"></span></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                    <div class="skill-info"><span>JavaScript (ES6+)</span><span>85%</span></div>
+                    <div class="skill-bar"><span class="progress" data-width="85%"></span></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fab fa-react"></i></div>
+                    <div class="skill-info"><span>React.js / Node.js</span><span>80%</span></div>
+                    <div class="skill-bar"><span class="progress" data-width="80%"></span></div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section reveal">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="image/thriftora.png" alt="Thriftora Project Screenshot">
+                    </div>
+                    <div class="card-content">
+                        <h3>Thriftora App</h3>
+                        <p>A specialized eCommerce platform for second-hand items. Features include real-time chat and product filtering.</p>
+                        <div class="tags"><span>React</span><span>CSS Grid</span><span>Node.js</span></div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="image/Screenshot 2026-04-22 154038.png" alt="Portfolio Screenshot">
+                    </div>
+                    <div class="card-content">
+                        <h3>Portfolio Website v1</h3>
+                        <p>Personal portfolio built with modern UI design principles and advanced CSS animations.</p>
+                        <div class="tags"><span>HTML</span><span>SCSS</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="image/library-system.png" alt="Library System Screenshot">
+                    </div>
+                    <div class="card-content">
+                        <h3>Library System</h3>
+                        <p>A classic, reliable library management system built with VB.NET and MS Access for efficient record-keeping.</p>
+                        <div class="tags"><span>VB.NET</span><span>MS Access</span><span>SQL</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+        <div class="container">
+            <div class="contact-card">
+                <h2>Get In Touch</h2>
+                <p>Have a question or a project proposal? Message me below, and I'll get back to you promptly.</p>
+                <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST"> <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <textarea name="message" placeholder="Your Message..." rows="6" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Harvey Moreno | Forged in Cagayan</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
